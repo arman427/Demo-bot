@@ -1,0 +1,26 @@
+{
+  "name": "Студия «Пример»",
+  "about": "Маникюр, педикюр и уход. Запишитесь онлайн за минуту.",
+  "address": "г. Москва, ул. Примерная, 1",
+  "phone": "+7 (900) 000-00-00",
+  "timezone": "Europe/Moscow",
+  "slot_step_minutes": 30,
+  "booking_horizon_days": 180,
+  "min_notice_minutes": 60,
+  "reminder_hours": 2,
+  "working_hours": {
+    "mon": ["10:00", "20:00"],
+    "tue": ["10:00", "20:00"],
+    "wed": ["10:00", "20:00"],
+    "thu": ["10:00", "20:00"],
+    "fri": ["10:00", "20:00"],
+    "sat": ["11:00", "18:00"],
+    "sun": null
+  },
+  "services": [
+    {"id": "manicure", "name": "Маникюр", "duration": 60, "price": 1500},
+    {"id": "manicure_gel", "name": "Маникюр + гель-лак", "duration": 120, "price": 2500},
+    {"id": "pedicure", "name": "Педикюр", "duration": 90, "price": 2200},
+    {"id": "brows", "name": "Коррекция бровей", "duration": 30, "price": 800}
+  ]
+}

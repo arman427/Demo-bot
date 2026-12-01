@@ -1,0 +1,10 @@
+services:
+  bot:
+    build: .
+    restart: always            # поднимется сам после сбоя и перезагрузки сервера
+    env_file: .env
+    environment:
+      TZ: Europe/Moscow
+    volumes:
+      - ./data:/app/data       # база живёт на диске сервера, а не внутри контейнера
+      - ./business.json:/app/business.json:ro   # правки услуг/графика без пересборки
